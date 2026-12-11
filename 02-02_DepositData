@@ -14,16 +14,9 @@
 	<li><span style="font-size:14px;">A <strong>dataset</strong> is a container for a set of research data, documentation, and code. Datasets contain files and metadata that describe those files.</span></li>
 </ul>
 
-<p>&nbsp;</p>
-
 <p><img alt="" loading="lazy" src="https://d1qywhc7l90rsa.cloudfront.net/accounts/166980/images/DataverseStructureDiagram.jpg" width="400" /></p>
 
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
 <hr />
-<p>&nbsp;</p>
 
 <h4 id="creating-a-dataverse-collection"><b>Creating a Dataverse collection</b><a class="heading-anchor" href="#creating-a-dataverse-collection" aria-label="Direct link to Creating a Dataverse collection" title="Direct link to Creating a Dataverse collection">#</a></h4>
 
@@ -35,55 +28,21 @@
 	<li><span style="font-size:14px;">Navigate to <a href="https://borealisdata.ca/dataverse/toronto" rel="noopener" target="_blank">U of T Dataverse</a> and log in with your UTORid</span></li>
 </ol>
 
-<p><img alt="Dataverse Log in" loading="lazy" src="https://d1qywhc7l90rsa.cloudfront.net/accounts/47428/images/dv_login.jpg" style="float: left;" /></p>
-
-<p><span style="font-size:14px;"></span></p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
+<p><img alt="Dataverse Log in" loading="lazy" src="https://d1qywhc7l90rsa.cloudfront.net/accounts/47428/images/dv_login.jpg" /></p>
 
 <p><span style="font-size:14px;">2. On the right side, click <strong>Add Data</strong></span></p>
 
 <p><span style="font-size:14px;">3. Select <strong>New Dataverse</strong></span></p>
 
-<p><img alt="Add data" loading="lazy" src="https://d1qywhc7l90rsa.cloudfront.net/accounts/47428/images/add_data4.jpg" style="float: left;" /></p>
+<p><img alt="Add data" loading="lazy" src="https://d1qywhc7l90rsa.cloudfront.net/accounts/47428/images/add_data4.jpg" /></p>
 
 <p><span style="font-size:14px;">4.&nbsp;Fill in the appropriate information</span></p>
 
 <p><span style="font-size:14px;">5. Click <strong>Create Dataverse</strong></span></p>
 
-<p><img alt="Fill-in information" loading="lazy" src="https://d1qywhc7l90rsa.cloudfront.net/accounts/47428/images/dataverse_screen.jpg" style="float: left;" /></p>
-
-<p>&nbsp;</p>
+<p><img alt="Fill-in information" loading="lazy" src="https://d1qywhc7l90rsa.cloudfront.net/accounts/47428/images/dataverse_screen.jpg" /></p>
 
 <p><span style="font-size:14px;">At this point, your Dataverse collection is unpublished and will only be visible to you. Go to Publishing your data for instructions on making your Dataverse collection available to others.</span></p>
-
-<p>&nbsp;</p>
 
 <h4 id="adding-a-dataset"><b>Adding a dataset</b><a class="heading-anchor" href="#adding-a-dataset" aria-label="Direct link to Adding a dataset" title="Direct link to Adding a dataset">#</a></h4>
 
@@ -93,15 +52,7 @@
 	<li><span style="font-size:14px;">Select <strong>New Dataset</strong></span></li>
 </ol>
 
-<p><img alt="New_dataset" loading="lazy" src="https://d1qywhc7l90rsa.cloudfront.net/accounts/47428/images/dataset_add.jpg" style="float: left;" /></p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
-
-<p>&nbsp;</p>
+<p><img alt="New_dataset" loading="lazy" src="https://d1qywhc7l90rsa.cloudfront.net/accounts/47428/images/dataset_add.jpg" /></p>
 
 <p><span style="font-size:14px;">&nbsp; &nbsp; &nbsp; 4. Fill in the appropriate information (note: go to <a href="https://guides.library.utoronto.ca/u-t-dataverse/licensing" rel="noopener" target="_blank">licensing</a> for guidance on choosing a license)</span></p>
 
@@ -109,9 +60,7 @@
 
 <p><span style="font-size:14px;">&nbsp; &nbsp; &nbsp; 6. Click <strong>Save Dataset</strong></span></p>
 
-<p><img alt="dataset_edit" loading="lazy" src="https://d1qywhc7l90rsa.cloudfront.net/accounts/47428/images/dataset_a.jpg" style="float: left;" /></p>
-
-<p>&nbsp;</p>
+<p><img alt="dataset_edit" loading="lazy" src="https://d1qywhc7l90rsa.cloudfront.net/accounts/47428/images/dataset_a.jpg" /></p>
 
 <p><span style="font-size:14px;">Note that you can upload up to 1000 files at a time. If your dataset has over 1000 files you can upload them in separate sessions, or you can use the <a href="https://borealisdata.ca/guides/en/latest/user/dataset-management.html?highlight=dvuploader" rel="noopener" target="_blank">DVUploader</a>, a command-line bulk uploader.</span></p>
 
