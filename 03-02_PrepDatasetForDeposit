@@ -8,7 +8,7 @@
 
 <hr>
 
-<h4><b>Considerations while preparing your data for deposit</b></h4>
+<h4 id="considerations-while-preparing-your-data-for-deposit"><b>Considerations while preparing your data for deposit</b><a class="heading-anchor" href="#considerations-while-preparing-your-data-for-deposit" aria-label="Direct link to Considerations while preparing your data for deposit" title="Direct link to Considerations while preparing your data for deposit">#</a></h4>
 
 <ol>
 	<li><b>Make sure your files are clean and usable.</b> This may include ensuring variable names and labels are consistent, removing duplicate or erroneous data, and removing any temporary or administrative notes not meant for external users.</li>

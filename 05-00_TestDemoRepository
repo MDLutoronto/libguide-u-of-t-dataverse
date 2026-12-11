@@ -10,7 +10,7 @@
 
 <hr>
 
-<h4><b>Create a demo repository account</b></h4>
+<h4 id="create-a-demo-repository-account"><b>Create a demo repository account</b><a class="heading-anchor" href="#create-a-demo-repository-account" aria-label="Direct link to Create a demo repository account" title="Direct link to Create a demo repository account">#</a></h4>
 <p> To create an account in the Borealis demo repository, you will need to create a demo account.
 <ol>
     <li>Navigate to the <a href="https://demo.borealisdata.ca/" tel="noopener" target="_blank">Borealis demo repository</a></li>

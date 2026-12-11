@@ -8,7 +8,7 @@
 <div data-darkreader-inline-bgcolor="" data-darkreader-inline-bgimage="" data-darkreader-inline-border-bottom="" data-darkreader-inline-border-left="" data-darkreader-inline-border-right="" data-darkreader-inline-border-top="" style="background: rgb(238, 238, 238); border: 1px solid rgb(204, 204, 204); padding: 5px 10px; --darkreader-inline-bgimage: initial; --darkreader-inline-bgcolor: var(--darkreader-background-eeeeee, #303235); --darkreader-inline-border-top: var(--darkreader-border-cccccc, #575f62); --darkreader-inline-border-right: var(--darkreader-border-cccccc, #575f62); --darkreader-inline-border-bottom: var(--darkreader-border-cccccc, #575f62); --darkreader-inline-border-left: var(--darkreader-border-cccccc, #575f62);">Once you publish a dataset, it <b>cannot</b> be unpublished.&nbsp;</div>
 
 <hr />
-<h4><b>Publish a dataverse collection</b></h4>
+<h4 id="publish-a-dataverse-collection"><b>Publish a dataverse collection</b><a class="heading-anchor" href="#publish-a-dataverse-collection" aria-label="Direct link to Publish a dataverse collection" title="Direct link to Publish a dataverse collection">#</a></h4>
 
 <ol>
 	<li>Go to your dataverse collection</li>
@@ -21,7 +21,7 @@
 </ol>
 
 <hr />
-<h4><b>Publish a dataset</b></h4>
+<h4 id="publish-a-dataset"><b>Publish a dataset</b><a class="heading-anchor" href="#publish-a-dataset" aria-label="Direct link to Publish a dataset" title="Direct link to Publish a dataset">#</a></h4>
 
 <ol>
 	<li>Go to your dataset</li>

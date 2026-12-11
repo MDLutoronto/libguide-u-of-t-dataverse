@@ -10,7 +10,7 @@
 
 <hr>
 
-<h4><b>Additional additional ways to improve data discoverability</b></h4>
+<h4 id="additional-ways-to-improve-data-discoverability"><b>Additional ways to improve data discoverability</b><a class="heading-anchor" href="#additional-ways-to-improve-data-discoverability" aria-label="Direct link to Additional ways to improve data discoverability" title="Direct link to Additional ways to improve data discoverability">#</a></h4>
 
 <ol>
 	<li><b>Describe your data with rich, standardized metadata.</b> This may include inputting a detailed description of your dataset, adding keywords, and using controlled vocabularies. U of T Dataverse also allows you to input discipline-specific metadata, including geospatial metadata, social science and humanities metadata, astronomy and astrophysics metadata, and life sciences metadata. Go to the <a href="https://zenodo.org/record/5668945" rel="noopener" target="_blank">Metadata Best Practices Guide</a> for more information and best practices.</li>

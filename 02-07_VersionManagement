@@ -10,7 +10,7 @@
 <p>A <b>major release</b> includes file updates, large metadata changes, or citation changes. Replacing a file in a published dataset will automatically be recorded as a major version update.</p>
 
 <hr />
-<h4><b>Replace a file in a published dataset</b></h4>
+<h4 id="replace-a-file-in-a-published-dataset"><b>Replace a file in a published dataset</b><a class="heading-anchor" href="#replace-a-file-in-a-published-dataset" aria-label="Direct link to Replace a file in a published dataset" title="Direct link to Replace a file in a published dataset">#</a></h4>
 
 <ol>
 	<li>Go to your dataset</li>
@@ -27,7 +27,7 @@
 </ol>
 
 <hr />
-<h4><b>Update metadata in a published dataset</b></h4>
+<h4 id="update-metadata-in-a-published-dataset"><b>Update metadata in a published dataset</b><a class="heading-anchor" href="#update-metadata-in-a-published-dataset" aria-label="Direct link to Update metadata in a published dataset" title="Direct link to Update metadata in a published dataset">#</a></h4>
 
 <ol>
 	<li>Go to your dataset</li>

@@ -3,7 +3,7 @@
 <link rel="stylesheet" href="https://mdlutoronto.github.io/libguide-toolkit/css/libguide.css">
 <h2 id="manage-data-access"><b>Manage Data Access</b><a class="heading-anchor" href="#manage-data-access" aria-label="Direct link to Manage Data Access" title="Direct link to Manage Data Access">#</a></h2>
 
-<h4><b>Access restrictions</b></h4>
+<h4 id="access-restrictions"><b>Access restrictions</b><a class="heading-anchor" href="#access-restrictions" aria-label="Direct link to Access restrictions" title="Direct link to Access restrictions">#</a></h4>
 
 <p>U of T Dataverse allows you to restrict who can view and access your data. This means that while the metadata record of your dataset will be public, users will need to request access in order to view and download restricted files. You can choose to restrict some or all of your files, including documentation.</p>
 
@@ -24,7 +24,7 @@
 <p>You can also update the terms of access after you have restricted the files.&nbsp;</p>
 
 <hr />
-<h4><b>Terms of Access</b></h4>
+<h4 id="terms-of-access"><b>Terms of Access</b><a class="heading-anchor" href="#terms-of-access" aria-label="Direct link to Terms of Access" title="Direct link to Terms of Access">#</a></h4>
 
 <p>U of T Dataverse allows you to add terms of access to your dataset to explain who can access restricted files, how, and under what conditions (e.g. &ldquo;only U of T staff and students can access restricted files on completion of a data use agreement&rdquo;).&nbsp;</p>
 
@@ -42,7 +42,7 @@
 </ol>
 
 <hr />
-<h4><b>Embargos</b></h4>
+<h4 id="embargos"><b>Embargos</b><a class="heading-anchor" href="#embargos" aria-label="Direct link to Embargos" title="Direct link to Embargos">#</a></h4>
 
 <p>You may choose to apply an embargo to indicate that a dataset exists and will be available at a specified future date. The embargoed files will automatically be made public once the embargo end date has passed (unless they have also been restricted).&nbsp;&nbsp;&nbsp;</p>
 
