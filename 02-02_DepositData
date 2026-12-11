@@ -288,7 +288,7 @@
             margin-top: 20px;
         }
 </style>
-<h2><b>Deposit Data</b></h2>
+<h2 id="deposit-data"><b>Deposit Data</b></h2>
 
 <h4><b>Dataverse collections and datasets</b></h4>
 

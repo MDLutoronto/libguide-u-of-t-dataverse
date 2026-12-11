@@ -291,7 +291,7 @@
         }
     </style>
     
-<h2><b>Make Data Discoverable</b></h2>
+<h2 id="make-data-discoverable"><b>Make Data Discoverable</b></h2>
 
 <p>Improving the discoverability of your data can increase the reach and impact of your research, promote research integrity, and contribute to knowledge production in your field. It is also an important part of making your data FAIR (Findable, Accessible, Interoperable, and Reusable). Visit the <a href="https://www.go-fair.org/fair-principles/" rel="noopener" target="_blank">Fair Principles website</a> to learn more.</p>
 

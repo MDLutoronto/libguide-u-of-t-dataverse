@@ -291,7 +291,7 @@
         }
     </style>
     
-<h2><b>Prepare Dataset for Deposit</b></h2>
+<h2 id="prepare-dataset-for-deposit"><b>Prepare Dataset for Deposit</b></h2>
 
 <p>It is important that your files are organized and understandable before you deposit them. This will make it easier for others to find, access, and reuse your data. Even if you plan to restrict access to your dataset, taking the time to organize and describe your data will ensure you receive relevant requests for access and that you can understand and interpret your data years from now.</p>
 

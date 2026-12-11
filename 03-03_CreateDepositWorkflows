@@ -291,7 +291,7 @@
         }
     </style>
     
-<h2><b>Create Deposit Workflows</b></h2>
+<h2 id="create-deposit-workflows"><b>Create Deposit Workflows</b></h2>
 
 <p>A deposit workflow is a set of instructions outlining what needs to happen for data to be deposited. A deposit workflow can be manual or automated. If you or your team will be regularly adding or updating data files, establishing a deposit workflow will help ensure your data files are described and deposited in a consistent manner.</p>
 

@@ -291,7 +291,7 @@
         }
     </style>
     
-<h2><b>Plan Data Structure</b></h2>
+<h2 id="plan-data-structure"><b>Plan Data Structure</b></h2>
 
 <p>You can deposit your research data directly into U of T Dataverse, or you can create a sub-dataverse collection for your datasets (go to <a href="https://guides.library.utoronto.ca/u-t-dataverse/deposit-data">Deposit Data</a> for more information). If you just want to publish a dataset, it may be easier to deposit it directly into U of T Dataverse. If you are depositing many related datasets and want to keep them together in one place, you may want to create your own dataverse collection within U of T Dataverse.</p>
 

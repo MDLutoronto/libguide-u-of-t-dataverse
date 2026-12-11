@@ -291,7 +291,7 @@
         }
     </style>
 
-<h2><b>Resources</b></h2>
+<h2 id="resources"><b>Resources</b></h2>
 
 <ul>
 	<li>Recorded workshop: <a href="https://play.library.utoronto.ca/watch/70b5bdd1c2d2e74f00062aee107444d2" rel="noopener" target="_blank">Depositing Research Data in U of T Dataverse (Borealis)</a></li>

@@ -460,7 +460,7 @@
             }
         }
 </style>
-<h2><b>Configure</b></h2>
+<h2 id="configure"><b>Configure</b></h2>
 
 <p>Follow these configuration steps to ensure that your data is structured and organized for deposit in U of T Dataverse, and to determine the appropriate licensing and discoverability for your data.</p>
 

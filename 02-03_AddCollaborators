@@ -288,7 +288,7 @@
             margin-top: 20px;
         }
 </style>
-<h2><b>Add Collaborators</b></h2>
+<h2 id="add-collaborators"><b>Add Collaborators</b></h2>
 
 <h4><b>Add collaborators affiliated with U of T</b></h4>
 

@@ -460,7 +460,7 @@
             }
         }
 </style>
-<h2><b>Get Started</b></h2>
+<h2 id="get-started"><b>Get Started</b></h2>
 
 <p>Learn how to use U of T Dataverse in Borealis to deposit, share, and manage your research data. Follow these steps to create an account and deposit your data.</p>
 

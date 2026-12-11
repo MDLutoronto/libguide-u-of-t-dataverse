@@ -294,7 +294,7 @@
     </style>
 <body>
 
-<h2><b>Frequently Asked Questions</b></h2>
+<h2 id="frequently-asked-questions"><b>Frequently Asked Questions</b></h2>
 
 <div class="accordion-container">
 <div class="accordion"><button aria-controls="content-1" aria-expanded="false" class="accordion-header"><span>1. Where can I practice using U of T Dataverse?</span> <span class="accordion-icon"></span></button>

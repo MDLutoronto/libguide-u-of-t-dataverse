@@ -293,7 +293,7 @@
 
 <img src="https://d1qywhc7l90rsa.cloudfront.net/accounts/166980/images/u-t-dataverse-borealis-logo-white-2.png" alt="">
 <br>
-<h2><b>U of T Dataverse in Borealis</b></h2>
+<h2 id="u-of-t-dataverse-in-borealis"><b>U of T Dataverse in Borealis</b></h2>
 
 <p>U of T Dataverse in Borealis is the institutional data repository of the University of Toronto. It is open to faculty, researchers, and students for research conducted at, or under the auspices of, U of T.</p>
 

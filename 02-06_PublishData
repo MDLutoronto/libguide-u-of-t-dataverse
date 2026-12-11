@@ -290,7 +290,7 @@
 </style>
 <style class="darkreader darkreader--sync" media="screen" type="text/css">
 </style>
-<h2><b>Publish Data</b></h2>
+<h2 id="publish-data"><b>Publish Data</b></h2>
 
 <p>Publishing a dataverse collection and dataset make them viewable and searchable by others.</p>
 

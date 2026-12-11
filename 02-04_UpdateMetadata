@@ -288,7 +288,7 @@
             margin-top: 20px;
         }
 </style>
-<h2><b>Update Metadata</b></h2>
+<h2 id="update-metadata"><b>Update Metadata</b></h2>
 
 <p><span style="font-size:14px;">You can add additional metadata to your dataverse collection and dataset once they&rsquo;ve been created. Adding metadata will make it easier for future users to search for, access, and reuse your data. For more information on metadata, go to the <a href="https://zenodo.org/record/5668945" rel="noopener" target="_blank">Metadata Best Practices Guide</a>.</span></p>
 
