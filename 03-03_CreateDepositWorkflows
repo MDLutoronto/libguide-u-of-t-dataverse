@@ -1,7 +1,6 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title></title>
-    <link rel="stylesheet" href="https://mdlutoronto.github.io/libguide-toolkit/css/libguide.css">
-    
+<link rel="stylesheet" href="https://mdlutoronto.github.io/libguide-toolkit/css/libguide.css">
 <h2 id="create-deposit-workflows"><b>Create Deposit Workflows</b><a class="heading-anchor" href="#create-deposit-workflows" aria-label="Direct link to Create Deposit Workflows" title="Direct link to Create Deposit Workflows">#</a></h2>
 
 <p>A deposit workflow is a set of instructions outlining what needs to happen for data to be deposited. A deposit workflow can be manual or automated. If you or your team will be regularly adding or updating data files, establishing a deposit workflow will help ensure your data files are described and deposited in a consistent manner.</p>

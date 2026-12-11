@@ -1,7 +1,6 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title></title>
-        <link rel="stylesheet" href="https://mdlutoronto.github.io/libguide-toolkit/css/libguide.css">
-
+<link rel="stylesheet" href="https://mdlutoronto.github.io/libguide-toolkit/css/libguide.css">
 <h2 id="resources"><b>Resources</b><a class="heading-anchor" href="#resources" aria-label="Direct link to Resources" title="Direct link to Resources">#</a></h2>
 
 <ul>
@@ -9,7 +8,7 @@
     <li><a href="https://borealisdata.ca/sensitive-data" rel="noopener" target="_blank">Borealis Statement on Sensitive and Confidential Data</a></li>
 	<li>Borealis User Guides:
 	<ul>
-		<li><a href="https://learn.scholarsportal.info/all-guides/borealis/"  rel="noopener" target="_blank">Introductory User Guide </a></li>
+		<li><a href="https://learn.scholarsportal.info/all-guides/borealis/" rel="noopener" target="_blank">Introductory User Guide</a></li>
 		<li><a href="https://borealisdata.ca/guides/en/latest/user/" rel="noopener" target="_blank">Advanced User Guide</a></li>
 		<li><a href="https://borealisdata.ca/guides/en/latest/api/index.html" rel="noopener" target="_blank">API Guide</a></li>
 		<li><a href="https://www.youtube.com/@BorealisData/videos" rel="noopener" target="_blank">Video Tutorials</a></li>

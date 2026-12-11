@@ -31,7 +31,7 @@
 
 <ol>
 	<li>Go to your dataset</li>
-	<li>Make necessary changes to your metadata (go to <a href=" https://guides.library.utoronto.ca/u-t-dataverse/update-metadata" target="_blank">Update Metadata</a> for details)</li>
+	<li>Make necessary changes to your metadata (go to <a href="https://guides.library.utoronto.ca/u-t-dataverse/update-metadata" target="_blank">Update Metadata</a> for details)</li>
 	<li>In the pop-up window, select <strong>Minor Release</strong> or <strong>Major Release</strong> to indicate whether this is a minor or major version update
 	<ul>
 		<li>Minor release: select this option for small metadata changes that do not impact the file/dataset citation</li>

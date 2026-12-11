@@ -1,28 +1,27 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title></title>
-       <link rel="stylesheet" href="https://mdlutoronto.github.io/libguide-toolkit/css/libguide.css">
+<link rel="stylesheet" href="https://mdlutoronto.github.io/libguide-toolkit/css/libguide.css">
 <h2 id="get-started"><b>Get Started</b><a class="heading-anchor" href="#get-started" aria-label="Direct link to Get Started" title="Direct link to Get Started">#</a></h2>
 
 <p>Learn how to use U of T Dataverse in Borealis to deposit, share, and manage your research data. Follow these steps to create an account and deposit your data.</p>
 
 <ul>
-    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/create-account">    Create account</a></li>
+    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/create-account">Create account</a></li>
 
-    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/deposit-data">     Deposit data</a></li>
+    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/deposit-data">Deposit data</a></li>
 
     <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/add-collaborators">Add collaborators</a></li>
 
-    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/update-metadata">    Update metadata</a></li>
+    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/update-metadata">Update metadata</a></li>
 
-    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/manage-data-access">  Manage data access</a></li>
+    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/manage-data-access">Manage data access</a></li>
 
-    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/publish-data">    Publish data</a></li>
+    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/publish-data">Publish data</a></li>
 
-    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/version-management">  Version management</a></li>
+    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/version-management">Version management</a></li>
 </ul>
 
 <p>Before making a real data deposit in U of T Dataverse, test out the features and functions of the Borealis platform in the <a href="https://guides.library.utoronto.ca/u-t-dataverse/demo-repository">demo repository</a>.</p>
-
 
 </section>
 </main>

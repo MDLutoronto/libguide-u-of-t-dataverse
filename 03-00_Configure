@@ -1,24 +1,23 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title></title>
-       <link rel="stylesheet" href="https://mdlutoronto.github.io/libguide-toolkit/css/libguide.css">
+<link rel="stylesheet" href="https://mdlutoronto.github.io/libguide-toolkit/css/libguide.css">
 <h2 id="configure"><b>Configure</b><a class="heading-anchor" href="#configure" aria-label="Direct link to Configure" title="Direct link to Configure">#</a></h2>
 
 <p>Follow these configuration steps to ensure that your data is structured and organized for deposit in U of T Dataverse, and to determine the appropriate licensing and discoverability for your data.</p>
 
 <ul>
-    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/plan-data-structure"> Plan data structure</a></li>
+    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/plan-data-structure">Plan data structure</a></li>
 
-    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/deposit-data">     Prepare dataset for deposit</a></li>
+    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/deposit-data">Prepare dataset for deposit</a></li>
 
     <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/deposit-workflows">Create deposit workflows</a></li>
 
-    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/licensing">    Licensing</a></li>
+    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/licensing">Licensing</a></li>
 
-    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/make-data-discoverable">  Make data discoverable</a></li>
+    <li><a href="https://guides.library.utoronto.ca/u-t-dataverse/make-data-discoverable">Make data discoverable</a></li>
 </ul>
 
 <p>Before making a real data deposit in U of T Dataverse, test out the features and functions of the Borealis platform in the <a href="https://guides.library.utoronto.ca/u-t-dataverse/demo-repository">demo repository</a>.</p>
-
 
 </section>
 </main>

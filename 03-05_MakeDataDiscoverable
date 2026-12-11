@@ -1,7 +1,6 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title></title>
-       <link rel="stylesheet" href="https://mdlutoronto.github.io/libguide-toolkit/css/libguide.css">
-    
+<link rel="stylesheet" href="https://mdlutoronto.github.io/libguide-toolkit/css/libguide.css">
 <h2 id="make-data-discoverable"><b>Make Data Discoverable</b><a class="heading-anchor" href="#make-data-discoverable" aria-label="Direct link to Make Data Discoverable" title="Direct link to Make Data Discoverable">#</a></h2>
 
 <p>Improving the discoverability of your data can increase the reach and impact of your research, promote research integrity, and contribute to knowledge production in your field. It is also an important part of making your data FAIR (Findable, Accessible, Interoperable, and Reusable). Visit the <a href="https://www.go-fair.org/fair-principles/" rel="noopener" target="_blank">Fair Principles website</a> to learn more.</p>
