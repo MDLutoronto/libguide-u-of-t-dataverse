@@ -401,6 +401,27 @@
             padding-bottom: 10px;
         }
         
+        /* Heading anchor link: shown on hover or keyboard focus */
+        .heading-anchor {
+            margin-left: 8px;
+            color: #007fa3;
+            font-weight: normal;
+            text-decoration: none;
+            opacity: 0;
+        }
+        
+        h2:hover .heading-anchor,
+        .heading-anchor:focus {
+            opacity: 1;
+        }
+        
+        /* Always show on touch screens, which have no hover */
+        @media (hover: none) {
+            .heading-anchor {
+                opacity: 1;
+            }
+        }
+        
         h3 {
             color: #1e3765;
             margin-top: 25px;
@@ -460,7 +481,7 @@
             }
         }
 </style>
-<h2 id="configure"><b>Configure</b></h2>
+<h2 id="configure"><b>Configure</b><a class="heading-anchor" href="#configure" aria-label="Direct link to Configure" title="Direct link to Configure">#</a></h2>
 
 <p>Follow these configuration steps to ensure that your data is structured and organized for deposit in U of T Dataverse, and to determine the appropriate licensing and discoverability for your data.</p>
 

@@ -280,6 +280,27 @@
             padding-bottom: 10px;
         }
         
+        /* Heading anchor link: shown on hover or keyboard focus */
+        .heading-anchor {
+            margin-left: 8px;
+            color: #007fa3;
+            font-weight: normal;
+            text-decoration: none;
+            opacity: 0;
+        }
+        
+        h2:hover .heading-anchor,
+        .heading-anchor:focus {
+            opacity: 1;
+        }
+        
+        /* Always show on touch screens, which have no hover */
+        @media (hover: none) {
+            .heading-anchor {
+                opacity: 1;
+            }
+        }
+        
         h3 {
             color: #1e3765;
             margin-top: 25px;
@@ -291,7 +312,7 @@
         }
     </style>
     
-<h2 id="licensing"><b>Licensing</b></h2>
+<h2 id="licensing"><b>Licensing</b><a class="heading-anchor" href="#licensing" aria-label="Direct link to Licensing" title="Direct link to Licensing">#</a></h2>
 
 
 <p>Applying a license to your dataset lets users know how they can use your data and under what conditions. U of T Dataverse allows you to apply Creative Commons licenses to your datasets (e.g., CC BY, CC BY-SA, etc.). You can use the <a href="https://chooser-beta.creativecommons.org/" rel="noopener" target="_blank">Creative Commons License Chooser</a> to help determine what license to apply to your data. U of T Dataverse also allows users to apply a custom license that may be more appropriate for your data, such as <a href="https://opendatacommons.org/" rel="noopener" target="_blank">Open Data Commons</a>.</p>
