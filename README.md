@@ -5,6 +5,9 @@ This is the active HTML/CSS code repository for the research guide, **U of T Dat
 ## How to use this repository
 Update the relevant code and content changes in this repository to correspond with changes made on the LibGuide. 
 
+## Styles and scripts
+The guide's CSS and accordion JavaScript live in [libguide-toolkit](https://github.com/MDLutoronto/libguide-toolkit) and are linked from each page. Edit them there, not here.
+
 ## Tech stack
 
 This LibGuide was written in the code editor VS Code. 
