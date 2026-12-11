@@ -3,7 +3,7 @@
 <link rel="stylesheet" href="https://mdlutoronto.github.io/libguide-toolkit/css/libguide.css">
 <h2 id="deposit-data"><b>Deposit Data</b><a class="heading-anchor" href="#deposit-data" aria-label="Direct link to Deposit Data" title="Direct link to Deposit Data">#</a></h2>
 
-<h4><b>Dataverse collections and datasets</b></h4>
+<h4 id="dataverse-collections-and-datasets"><b>Dataverse collections and datasets</b><a class="heading-anchor" href="#dataverse-collections-and-datasets" aria-label="Direct link to Dataverse collections and datasets" title="Direct link to Dataverse collections and datasets">#</a></h4>
 
 <p><span style="font-size:14px;">U of T Dataverse is organized into Dataverse collections and datasets.</span></p>
 
@@ -25,7 +25,7 @@
 <hr />
 <p>&nbsp;</p>
 
-<h4><b>Creating a Dataverse collection</b></h4>
+<h4 id="creating-a-dataverse-collection"><b>Creating a Dataverse collection</b><a class="heading-anchor" href="#creating-a-dataverse-collection" aria-label="Direct link to Creating a Dataverse collection" title="Direct link to Creating a Dataverse collection">#</a></h4>
 
 <p><span style="font-size:14px;">You can create a Dataverse collection for your personal use, a project team or lab, a specific research project or publication, or any other organizing principle that makes sense for you.</span></p>
 
@@ -86,7 +86,7 @@
 
 <p>&nbsp;</p>
 
-<h4><b>Adding a dataset</b></h4>
+<h4 id="adding-a-dataset"><b>Adding a dataset</b><a class="heading-anchor" href="#adding-a-dataset" aria-label="Direct link to Adding a dataset" title="Direct link to Adding a dataset">#</a></h4>
 
 <ol>
 	<li><span style="font-size:14px;">Go to your Dataverse collection</span></li>
@@ -116,7 +116,7 @@
 
 <p><span style="font-size:14px;">Note that you can upload up to 1000 files at a time. If your dataset has over 1000 files you can upload them in separate sessions, or you can use the <a href="https://borealisdata.ca/guides/en/latest/user/dataset-management.html?highlight=dvuploader" rel="noopener" target="_blank">DVUploader</a>, a command-line bulk uploader.</span></p>
 
-<h4><b>Depositing large files</b></h4>
+<h4 id="depositing-large-files"><b>Depositing large files</b><a class="heading-anchor" href="#depositing-large-files" aria-label="Direct link to Depositing large files" title="Direct link to Depositing large files">#</a></h4>
 
 <p><span style="font-size:14px;">U of T Dataverse can currently accept individual files that are up to 5 GB. If you need to deposit files that are larger than 5 GB you can compress your files into a ZIP or TAR file format. Note that U of T Dataverse will automatically unzip the first level of compression when you add your data files, so if you are depositing files larger than 5 GB you will need to double zip your file(s).</span></p>
 

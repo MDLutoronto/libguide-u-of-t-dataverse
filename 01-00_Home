@@ -18,7 +18,7 @@
 
 <hr>   
 
-<h3><b>Why choose U of T Dataverse?</b></h3>
+<h3 id="why-choose-u-of-t-dataverse"><b>Why choose U of T Dataverse?</b><a class="heading-anchor" href="#why-choose-u-of-t-dataverse" aria-label="Direct link to Why choose U of T Dataverse?" title="Direct link to Why choose U of T Dataverse?">#</a></h3>
 <br>
 
 <div class="accordion-container">
@@ -67,7 +67,7 @@
 
 <hr>
 
-<h3><b>Is U of T Dataverse the best repository for my data?</b></h3>
+<h3 id="is-u-of-t-dataverse-the-best-repository-for-my-data"><b>Is U of T Dataverse the best repository for my data?</b><a class="heading-anchor" href="#is-u-of-t-dataverse-the-best-repository-for-my-data" aria-label="Direct link to Is U of T Dataverse the best repository for my data?" title="Direct link to Is U of T Dataverse the best repository for my data?">#</a></h3>
 <p>Choosing the right repository will help ensure your data is preserved, discoverable and accessible. Below are some considerations to help you decide if U of T Dataverse is the right repository for you:</p>
 <ul>
     <li><b>Journal and funder requirements:</b> Some funders or publishers may have expectations related to data deposit or sharing, such as requiring or recommending the use of specific repositories.</li>

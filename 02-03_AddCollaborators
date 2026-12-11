@@ -3,7 +3,7 @@
 <link rel="stylesheet" href="https://mdlutoronto.github.io/libguide-toolkit/css/libguide.css">
 <h2 id="add-collaborators"><b>Add Collaborators</b><a class="heading-anchor" href="#add-collaborators" aria-label="Direct link to Add Collaborators" title="Direct link to Add Collaborators">#</a></h2>
 
-<h4><b>Add collaborators affiliated with U of T</b></h4>
+<h4 id="add-collaborators-affiliated-with-u-of-t"><b>Add collaborators affiliated with U of T</b><a class="heading-anchor" href="#add-collaborators-affiliated-with-u-of-t" aria-label="Direct link to Add collaborators affiliated with U of T" title="Direct link to Add collaborators affiliated with U of T">#</a></h4>
 
 <ol>
 	<li><span style="font-size:14px;">Confirm that the collaborator you are trying to add has created an account on U of T Dataverse (refer too Create an Account for more information).</span></li>
@@ -56,7 +56,7 @@
 
 <p>&nbsp;</p>
 
-<h4><b>Add collaborators outside of U of T</b></h4>
+<h4 id="add-collaborators-outside-of-u-of-t"><b>Add collaborators outside of U of T</b><a class="heading-anchor" href="#add-collaborators-outside-of-u-of-t" aria-label="Direct link to Add collaborators outside of U of T" title="Direct link to Add collaborators outside of U of T">#</a></h4>
 
 <p><span style="font-size:14px;">Only users who are affiliated with U of T and have a UTORid can create a dataverse collection or dataset in U of T Dataverse. However, once you have created a dataverse collection or dataset, you can add external collaborators. The person you would like to add must first sign up for an account with Borealis. After the external collaborator has registered their external collaborator account, the dataverse collection or dataset administrator can add them as a collaborator.</span></p>
 

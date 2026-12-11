@@ -8,7 +8,7 @@
 
 <hr>
 
-<h4><b>Considerations for planning your data deposit structure</b></h4>
+<h4 id="considerations-for-planning-your-data-deposit-structure"><b>Considerations for planning your data deposit structure</b><a class="heading-anchor" href="#considerations-for-planning-your-data-deposit-structure" aria-label="Direct link to Considerations for planning your data deposit structure" title="Direct link to Considerations for planning your data deposit structure">#</a></h4>
 
 <ol>
 	<li><b>Think about how you want to use your dataverse collection over time.</b> If you decide to create a dataverse collection for your data, think about who it is for and how you want to use it. For example, is this dataverse collection for your own personal research data, a project team or lab, or for a specific research project?</li>
